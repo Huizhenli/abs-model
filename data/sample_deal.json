@@ -1,0 +1,29 @@
+{
+  "mode": "sequential",
+  "reserve_initial": 347552.52,
+  "reserve_target": 695105.05,
+  "turbo": false,
+  "tranches": [
+    {
+      "name": "A",
+      "notional": 48657353.18,
+      "rate": 0.045,
+      "kind": "standard",
+      "price": 1.0
+    },
+    {
+      "name": "B",
+      "notional": 8341260.55,
+      "rate": 0.06,
+      "kind": "standard",
+      "price": 1.0
+    },
+    {
+      "name": "C",
+      "notional": 5560840.36,
+      "rate": 0.085,
+      "kind": "standard",
+      "price": 1.0
+    }
+  ]
+}

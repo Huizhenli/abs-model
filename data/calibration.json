@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "calibrated_on": "2026-11-23",
+    "window_start": "1991-01-01",
+    "source": "FRED (Federal Reserve Bank of St. Louis) public CSV series"
+  },
+  "short_rate": {
+    "series": "TB3MS",
+    "kappa": 0.0850975504601306,
+    "theta": 0.01882964942016592,
+    "sigma": 0.006463074966975219,
+    "r0": 0.0405,
+    "n_obs": 430,
+    "start": "1991-01-01",
+    "end": "2026-10-01"
+  },
+  "home_price": {
+    "series": "CSUSHPINSA",
+    "annual_drift": 0.045164383095834815,
+    "annual_vol": 0.0577649159012753,
+    "n_obs": 416,
+    "start": "1991-01-01",
+    "end": "2026-08-01"
+  },
+  "market_spread": {
+    "MORTGAGE": {
+      "series": "MORTGAGE30US - TB3MS",
+      "spread": 0.033091593023255816,
+      "sd": 0.010901216804452007,
+      "n_obs": 430,
+      "start": "1991-01-01",
+      "end": "2026-10-01"
+    },
+    "AUTO": {
+      "series": "TERMCBAUTO48NS - TB3MS",
+      "spread": 0.04410699300699301,
+      "sd": 0.01051519122641713,
+      "n_obs": 143,
+      "start": "1991-02-01",
+      "end": "2026-08-01"
+    }
+  },
+  "observed_loss_rates": {
+    "mortgage_net_charge_off": {
+      "series": "CORSFRMACBS",
+      "mean": 0.003502112676056338,
+      "n_obs": 142,
+      "start": "1991-01-01",
+      "end": "2026-04-01"
+    },
+    "mortgage_delinquency_not_used": {
+      "series": "DRSFRMACBS",
+      "mean": 0.03716549295774648,
+      "n_obs": 142,
+      "start": "1991-01-01",
+      "end": "2026-04-01"
+    },
+    "consumer_net_charge_off_not_used": {
+      "series": "CORCACBS",
+      "mean": 0.025211267605633803,
+      "n_obs": 142,
+      "start": "1991-01-01",
+      "end": "2026-04-01"
+    }
+  },
+  "default_calibration": {
+    "MORTGAGE": {
+      "base_cdr": 0.0674136061973382,
+      "target_net_loss_rate": 0.003502112676056338,
+      "achieved_net_loss_rate": 0.003502150035788804,
+      "implied_annual_default_rate": 0.029549473705769724,
+      "implied_loss_severity": 0.11851818650512841
+    }
+  },
+  "uncalibrated_placeholders": [
+    "auto default level (no auto-specific charge-off series on FRED)",
+    "prepayment speeds (base_cpr: mortgage = 100% PSA convention, auto = placeholder)",
+    "refinancing sensitivity, credit-score and LTV effects, macro_sigma, macro_beta",
+    "car depreciation, recovery rates and lags, vacation-home dynamics",
+    "loan-tape characteristics of the synthetic generator"
+  ]
+}
