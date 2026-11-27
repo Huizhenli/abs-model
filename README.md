@@ -136,3 +136,7 @@ Gains flatten as workers approach the core count; measure on your own hardware.
 - **Simplifications:** whole-loan default/prepayment (no partial prepayment), monthly rate reset for variable loans, a
   single macro factor, no servicing fees or delinquency states, no rate-dependent tranche coupons. DIRR is defined only
   for standard tranches bought at par. Pro-rata runs show identical Average Life across tranches by construction.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The model is provided for education and research, without warranty; see Limitations before relying on any output.

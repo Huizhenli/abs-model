@@ -7,6 +7,7 @@ name = "absmodel"
 version = "0.1.0"
 description = "Monte Carlo ABS waterfall model: loan pool -> structured securities -> IRR / Average Life / DIRR / rating"
 readme = "README.md"
+license = {text = "MIT"}
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26", "pandas>=2.0"]
 
